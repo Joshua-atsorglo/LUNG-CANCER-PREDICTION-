@@ -71,6 +71,7 @@ print("Accuracy:", accuracy_score(y_test, y_pred))
 print("Confusion Matrix:\n", confusion_matrix(y_test, y_pred))
 
 ## DASHBOARD (Power BI)
+https://github.com/Joshua-atsorglo/LUNG-CANCER-PREDICTION-/blob/main/file_00000000a70461f480c552c10d0951fa.png
 
 1. Load dataset in Power BI Desktop (cancer patient data sets.csv).
 
