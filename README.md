@@ -86,7 +86,7 @@ Group ages (e.g., 20-30, 31-40) using Power BI’s “Group By” feature.
 
 Patients aged 50-60 with a history of smoking and alcohol consumption have the highest lung cancer incidence.
 
-## ECOMMENDATIONS & CONCLUSIONS 
+## RECOMMENDATIONS & CONCLUSIONS 
 
 ##Recommendations:
 
